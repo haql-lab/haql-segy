@@ -44,5 +44,9 @@ headers = SegyReader("file.sgy").read_trace_headers()
 ## Repository
 
 ```
-No1MLEngineer/haql-segy (private)
+haql-lab/haql-segy
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
